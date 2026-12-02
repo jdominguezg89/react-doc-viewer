@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.0.7](https://github.com/jdominguezg89/react-doc-viewer/compare/v2.0.6...v2.0.7) (2026-12-02)
+
+
+### Fixed
+
+* **pdf:** stop read-only form field values from showing twice ([#57](https://github.com/jdominguezg89/react-doc-viewer/issues/57)) ([5de8875](https://github.com/jdominguezg89/react-doc-viewer/commit/5de8875386093bffcbbcc28add1dac671acef5ed))
+
 ## [2.0.6](https://github.com/jdominguezg89/react-doc-viewer/compare/v2.0.5...v2.0.6) (2026-11-27)
 
 
