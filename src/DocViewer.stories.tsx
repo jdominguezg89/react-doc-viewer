@@ -14,6 +14,7 @@ import pdfFile from "./exampleFiles/pdf-file.pdf?url";
 import pdfJbig2File from "./exampleFiles/pdf-jbig2-file.pdf?url";
 import pdfJpxFile from "./exampleFiles/pdf-jpx-file.pdf?url";
 import pdfMultiplePagesFile from "./exampleFiles/pdf-multiple-pages-file.pdf?url";
+import pdfReadonlyFieldFile from "./exampleFiles/pdf-readonly-field-file.pdf?url";
 import pngFile from "./exampleFiles/png-image.png?url";
 import txtFile from "./exampleFiles/txt-file.txt?url";
 import webpFile from "./exampleFiles/webp-file.webp?url";
@@ -74,6 +75,16 @@ export const PdfScannedJbig2: Story = {
 export const PdfScannedJpx: Story = {
   name: "PDF, scanned (JPEG 2000 image)",
   args: { documents: [{ uri: pdfJpxFile }] },
+};
+
+/**
+ * A PDF with a read-only form field. pdf.js paints its value on the canvas
+ * and also adds a hidden HTML copy to the annotation layer; if that copy
+ * becomes visible the value shows twice, slightly offset.
+ */
+export const PdfReadOnlyField: Story = {
+  name: "PDF, read-only form field",
+  args: { documents: [{ uri: pdfReadonlyFieldFile }] },
 };
 
 export const PdfContinuousScroll: Story = {

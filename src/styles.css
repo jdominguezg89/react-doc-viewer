@@ -276,6 +276,17 @@
   margin: 20px 0;
 }
 
+/*
+ * pdf.js paints the value of a read-only form field on the canvas and also
+ * adds an HTML copy to the annotation layer, marked `hidden`. It gives that
+ * copy an inline `display: table-cell`, which beats the browser's own
+ * `[hidden] { display: none }`, so the value showed twice, one over the
+ * other. pdf.js's viewer forces hidden elements off the same way.
+ */
+.rdv .react-pdf__Page__annotations [hidden] {
+  display: none !important;
+}
+
 .rdv-pdf-page__tag {
   padding: 0;
   padding-block-end: 10px;
