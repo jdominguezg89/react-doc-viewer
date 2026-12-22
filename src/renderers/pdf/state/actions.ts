@@ -46,7 +46,4 @@ export const setCurrentPage = (value: number): SetCurrentPage => ({
 });
 
 export type PDFActions =
-  | SetZoomLevel
-  | SetPDFPaginated
-  | SetNumPages
-  | SetCurrentPage;
+  SetZoomLevel | SetPDFPaginated | SetNumPages | SetCurrentPage;

@@ -284,6 +284,7 @@
  * other. pdf.js's viewer forces hidden elements off the same way.
  */
 .rdv .react-pdf__Page__annotations [hidden] {
+  /* biome-ignore lint/complexity/noImportantStyles: has to beat pdf.js inline display */
   display: none !important;
 }
 
