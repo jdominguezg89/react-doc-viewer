@@ -39,10 +39,7 @@ export interface IMsDocConfig {
 }
 
 export type RequestHeadersPolicy =
-  | "all"
-  | "same-origin"
-  | string[]
-  | ((uri: string) => boolean);
+  "all" | "same-origin" | string[] | ((uri: string) => boolean);
 
 export interface IFetchConfig {
   /**
