@@ -2,6 +2,13 @@
 
 All notable changes to this project are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project adheres to [Semantic Versioning](https://semver.org/).
 
+## [2.0.8](https://github.com/jdominguezg89/react-doc-viewer/compare/v2.0.7...v2.0.8) (2026-12-30)
+
+
+### Fixed
+
+* **deps:** update dependency papaparse to v5.7.2 ([#67](https://github.com/jdominguezg89/react-doc-viewer/issues/67)) ([d961f09](https://github.com/jdominguezg89/react-doc-viewer/commit/d961f097f0b83471b9067962bdee409e683127e3))
+
 ## [2.0.7](https://github.com/jdominguezg89/react-doc-viewer/compare/v2.0.6...v2.0.7) (2026-12-02)
 
 
